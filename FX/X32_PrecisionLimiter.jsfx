@@ -1,4 +1,19 @@
 desc:X32-style Precision Limiter
+author: Der-Tino
+version: 1.0
+changelog: First release in the ReaPack repository.
+license: GPL-3.0-or-later
+link: https://github.com/Der-Tino/X32_Style_Reaper_Plugins
+donation:
+  https://github.com/sponsors/Der-Tino
+  https://ko-fi.com/dertino
+about:
+  # X32-style Precision Limiter
+  Limiter modeled on the X32/M32 "Precision Limiter": no threshold control, input gain
+  drives into a 0 dBFS ceiling, output gain sets the maximum level. 1.5 ms lookahead
+  (compensated by REAPER), squeeze and autogain.
+  Not a clone of the original DSP and not affiliated with Behringer or Music Tribe.
+
 // Nachbau der Bedienlogik des X32/M32 "Precision Limiter" fuer Offline-Uebung in REAPER.
 // Kein Klon des Original-DSP. Squeeze und Autogain sind Annaeherungen.
 //

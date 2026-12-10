@@ -1,4 +1,19 @@
-desc:X32-style Combinator (5-Band Multiband Compressor, ohne SBC)
+desc:X32-style Combinator (5-band multiband compressor, without SBC)
+author: Der-Tino
+version: 1.0
+changelog: First release in the ReaPack repository.
+license: GPL-3.0-or-later
+link: https://github.com/Der-Tino/X32_Style_Reaper_Plugins
+donation:
+  https://github.com/sponsors/Der-Tino
+  https://ko-fi.com/dertino
+about:
+  # X32-style Combinator
+  5-band multiband compressor modeled on the controls and parameter ranges of the
+  X32/M32 "Combinator" effect (without SBC). Global threshold/ratio/attack/release
+  with per-band threshold and gain offsets, band lock, band solo, mix and a custom GUI.
+  Not a clone of the original DSP and not affiliated with Behringer or Music Tribe.
+
 // Nachbau der Bedienlogik des X32/M32 "Combinator" fuer Offline-Uebung in REAPER.
 // Kein Klon des Original-DSP. Crossover-Grundfrequenzen und Attack-Skala sind geschaetzt.
 //
