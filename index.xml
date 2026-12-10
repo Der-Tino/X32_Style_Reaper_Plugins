@@ -1,2 +1,62 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="Der-Tino X32-style JSFX"/>
+<index version="1" name="Der-Tino X32-style JSFX" commit="fa6366080fc640c2fa3cc02cf987c68c60b45436">
+  <category name="FX">
+    <reapack name="X32_Combinator.jsfx" type="effect" desc="X32-style Combinator (5-band multiband compressor, without SBC)">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel0 \b \fs36 X32-style Combinator\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 5-band multiband compressor modeled on the controls and parameter ranges of the X32/M32 "Combinator" effect (without SBC). Global threshold/ratio/attack/release with per-band threshold and gain offsets, band lock, band solo, mix and a custom GUI. Not a clone of the original DSP and not affiliated with Behringer or Music Tribe.\par}
+}
+]]></description>
+        <link rel="website">https://github.com/Der-Tino/X32_Style_Reaper_Plugins</link>
+        <link rel="donation">https://github.com/sponsors/Der-Tino</link>
+        <link rel="donation">https://ko-fi.com/dertino</link>
+      </metadata>
+      <version name="1.0" author="Der-Tino" time="2026-12-10T15:17:44Z">
+        <changelog><![CDATA[First release in the ReaPack repository.]]></changelog>
+        <source>https://github.com/Der-Tino/X32_Style_Reaper_Plugins/raw/fa6366080fc640c2fa3cc02cf987c68c60b45436/FX/X32_Combinator.jsfx</source>
+      </version>
+    </reapack>
+    <reapack name="X32_PrecisionLimiter.jsfx" type="effect" desc="X32-style Precision Limiter">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel0 \b \fs36 X32-style Precision Limiter\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Limiter modeled on the X32/M32 "Precision Limiter": no threshold control, input gain drives into a 0 dBFS ceiling, output gain sets the maximum level. 1.5 ms lookahead (compensated by REAPER), squeeze and autogain. Not a clone of the original DSP and not affiliated with Behringer or Music Tribe.\par}
+}
+]]></description>
+        <link rel="website">https://github.com/Der-Tino/X32_Style_Reaper_Plugins</link>
+        <link rel="donation">https://github.com/sponsors/Der-Tino</link>
+        <link rel="donation">https://ko-fi.com/dertino</link>
+      </metadata>
+      <version name="1.0" author="Der-Tino" time="2026-12-10T15:17:44Z">
+        <changelog><![CDATA[First release in the ReaPack repository.]]></changelog>
+        <source>https://github.com/Der-Tino/X32_Style_Reaper_Plugins/raw/fa6366080fc640c2fa3cc02cf987c68c60b45436/FX/X32_PrecisionLimiter.jsfx</source>
+      </version>
+    </reapack>
+    <reapack name="X32_TubeStage.jsfx" type="effect" desc="X32-style Tube Stage / Overdrive">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel0 \b \fs36 X32-style Tube Stage / Overdrive\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Tube saturation modeled on the X32/M32 "Tube Stage / Overdrive": lo/hi cut at the input, 4x oversampled tube stage with separate even and odd harmonics, bass/treble shelving and output gain. Not a clone of the original DSP and not affiliated with Behringer or Music Tribe.\par}
+}
+]]></description>
+        <link rel="website">https://github.com/Der-Tino/X32_Style_Reaper_Plugins</link>
+        <link rel="donation">https://github.com/sponsors/Der-Tino</link>
+        <link rel="donation">https://ko-fi.com/dertino</link>
+      </metadata>
+      <version name="1.0" author="Der-Tino" time="2026-12-10T15:17:44Z">
+        <changelog><![CDATA[First release in the ReaPack repository.]]></changelog>
+        <source>https://github.com/Der-Tino/X32_Style_Reaper_Plugins/raw/fa6366080fc640c2fa3cc02cf987c68c60b45436/FX/X32_TubeStage.jsfx</source>
+      </version>
+    </reapack>
+  </category>
+</index>
